@@ -26,6 +26,13 @@ JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: ever
 
 "JahanNama" = جهان (world) + نما (view). The classical Persian name for a world atlas — a book that *shows the world*. This one is a web page that does the same job: it shows you the world, anywhere, with nothing underneath it but itself.
 
+
+## Day & night
+
+The globe with its live day/night terminator — full daylight beside the real shadow of night.
+
+<p align="center"><img src="PREVIEW-THEMES.png" alt="JahanNama — day and night" width="100%"></p>
+
 ## Why a globe in a single file?
 
 An interactive globe usually drags a small ecosystem behind it: a tile server, a mapping library, an internet connection — and the day any of those dies, your map dies with it. JahanNama takes the opposite bet: one file, checked into git, that renders the planet itself.
