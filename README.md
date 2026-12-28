@@ -27,9 +27,9 @@ JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: ever
 "JahanNama" = جهان (world) + نما (view). The classical Persian name for a world atlas — a book that *shows the world*. This one is a web page that does the same job: it shows you the world, anywhere, with nothing underneath it but itself.
 
 
-## Day & night
+## Dark & light
 
-The globe with its live day/night terminator — full daylight beside the real shadow of night.
+Both themes, side by side — your choice, remembered.
 
 <p align="center"><img src="PREVIEW-THEMES.png" alt="JahanNama — day and night" width="100%"></p>
 
