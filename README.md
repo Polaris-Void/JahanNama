@@ -6,7 +6,7 @@ English | [فارسی](README.FA.md)
 
 **The world in a single HTML file — 242 countries, 4,572 provinces & states, Iran's 31 provinces, and a night side that follows the real sun.**
 
-JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: every country's borders, population and economy, the first-level divisions of all 242 countries and territories, every Iranian province with its census history, a live day/night terminator computed from the sun's actual position, and a fully bilingual English ⇄ فارسی interface that flips direction, numerals and search on demand. Open it once — from disk, from a USB stick, from a phone — and it runs forever with no server, no build step, and not a single network request.
+JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: every country's borders, plus its population and economy where recorded, the first-level divisions of all 242 countries and territories, every Iranian province with its census history, a live day/night terminator computed from the sun's actual position, and a fully bilingual English ⇄ فارسی interface that flips direction, numerals and search on demand. Open it once — from disk, from a USB stick, from a phone — and it runs forever with no server, no build step, and not a single network request.
 
 **v5 · 242 countries · 4,572 divisions · ≈1.4 MB**
 
@@ -54,17 +54,17 @@ The result survives link rot, airplane Wi-Fi, air-gapped machines and the year 2
 - **Persian and English are first-class, not translations.** The app opens in English by default — one keystroke flips the entire interface: direction (RTL ⇄ LTR), numerals, labels on the globe, dates, and the search index. Your choice is remembered for the next visit. The search itself is bilingual: type `ألمانيا`, `آلمان`, `Germany` or `GER` and you land on the same country. Persian text is normalized (Arabic ي/ك, ZWNJ, spacing) before matching, so a query typed with any keyboard works.
 - **Every country has its divisions; Iran is a citizen, not an afterthought.** All 242 countries and territories carry their first-level divisions — 4,572 provinces, states and districts in total — drawn on the globe when you zoom in. Iran's 31 provinces go further: capitals, area, county counts, two census figures, highlights and a bilingual description; each opens its own card, and clicking a province inside Iran drills into its province map with real boundaries.
 - **The renderer is hand-rolled, not a library.** An orthographic projection on a plain 2D canvas: 242 countries in 446 boundary pieces (11,893 world vertices) with adaptive level-of-detail, drag with inertia, wheel/pinch zoom, double-click to fly in, and a device-pixel-ratio-aware backing store. No WebGL, no mapping framework.
-- **Cards that know the place.** A country card carries its flag, capital (marked on the globe), region, population, area, GDP, currency, dialling code, web domain, native name — and the capital's live local time and time zone. Province and division cards carry their own population and capital.
+- **Cards that know the place.** A country card carries a generic flag icon with its ISO code badge (not a national flag), its capital (marked on the globe), region, population, area, GDP, currency, dialling code, web domain, native name — and, where recorded, the capital's live local time and time zone. A few fields are absent from the sources — 4 capitals, 5 populations and 26 GDP figures — and those cards say so (“not recorded” / “no permanent population”) instead of inventing a value. Province and division cards carry their own population and capital, where recorded.
 - **Search that forgives.** Cross-language queries, ISO codes, capitals, historical names and aliases all rank their country first. Empty, blank and lone-ZWNJ queries are handled as empty, and unknown text says so instead of guessing.
 
 ## Features
 
-- 242 countries & territories with borders, capitals, area, population and GDP (World Bank 2025) — click any country for its card
+- 242 countries & territories with borders and area, plus capitals, population and GDP (World Bank 2025) where recorded — missing fields show as “not recorded”; click any country for its card
 - 4,572 first-level divisions (states/provinces/districts) across all 242 countries, outlined when zoomed in
 - Iran's 31 provinces: capitals, area, county counts, 2016-census & 2026-estimate populations, highlights, bilingual descriptions
 - Live day/night terminator from the real sun position (off by default, one switch in settings) + ±12h time-travel dial with an auto button that follows the real clock
 - Population-density choropleth layer with its own legend; settings switches for labels, graticule, equator and auto-rotation
-- Flags and capital markers on the globe; live local time and time zone on every country card
+- Generic flag icon with ISO code badge on country cards, capital markers on the globe; live local time and time zone where recorded
 - Bilingual instant search: cross-language, normalized Persian, aliases, ISO codes, capitals
 - Full English ⇄ فارسی switch (English by default, choice remembered): direction, numerals, globe labels, dates
 - Drag/inertia, wheel & pinch zoom, double-click fly-in, fullscreen
@@ -150,7 +150,7 @@ Yes — the CSP blocks every outbound request by design, and it still works. The
 195 is the count of UN member states; the other ~47 are territories and dependencies people actually search for — Greenland, Puerto Rico, Aruba, Hong Kong — each with its own card and divisions.
 
 **Where do the population numbers come from?**
-Country-level population and GDP are World Bank 2025 figures; Iranian provinces carry the 2016 census alongside the 2026 estimate.
+Country-level population and GDP are World Bank 2025 figures where recorded (a few territories have none, and their cards say “not recorded”); Iranian provinces carry the 2016 census alongside the 2026 estimate.
 
 **Can I use it in my own project?**
 Yes — Apache-2.0. The file is self-contained by design; embed it, fork it, strip it for parts.

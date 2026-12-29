@@ -659,7 +659,7 @@ fa: {
   appTitle:'جهان‌نما', hdSub:'کرهٔ زمین تعاملی', pSub:'INTERACTIVE GLOBE',
   home:'نمای کلی', rotate:'چرخش', settings:'تنظیمات', about:'درباره',
   searchPh:'جستجو',
-  hintHome:'روی هر کشور کلیک کنید تا <b>هایلایت</b> شود، تقسیمات کشوری‌اش رسم شود و اطلاعات کاملش را ببینید — از <b class="c">۳۱ استان ایران</b> گرفته تا دورافتاده‌ترین جزیرهٔ جهان. <b>کشیدن</b>: چرخش • <b>اسکرول</b>: بزرگ‌نمایی',
+  hintHome:'روی هر کشور کلیک کنید تا <b>هایلایت</b> شود، تقسیمات کشوری‌اش رسم شود و اطلاعاتش را ببینید — از <b class="c">۳۱ استان ایران</b> گرفته تا دورافتاده‌ترین جزیرهٔ جهان. <b>کشیدن</b>: چرخش • <b>اسکرول</b>: بزرگ‌نمایی',
   ctaIran:'کشف استان‌های ایران', ctaIranSub:'۳۱ استان • داده‌های ۱۴۰۵',
   continent:'قاره', subregion:'ناحیه', capital:'پایتخت', population:'جمعیت',
   area:'مساحت', approx:'تقریبی', density:'تراکم', perKm:'نفر در کیلومتر مربع',
@@ -690,9 +690,9 @@ fa: {
   feat1t:'چرخش روان کره', feat1s:'کشیدن با ماوس یا لمس، چرخش نرم و بزرگ‌نمایی روون',
   feat2t:'تقسیمات همهٔ کشورها', feat2s:'استان، ایالت، بخش و… برای ۲۴۲ سرزمین',
   feat3t:'تمرکز ویژه بر ایران', feat3s:'۳۱ استان با مرکز، جمعیت و شهرستان‌ها',
-  feat4t:'ساعت زندهٔ هر کشور', feat4s:'نمایش زمان محلی و منطقهٔ زمانی پایتخت‌ها',
+  feat4t:'ساعت زندهٔ هر کشور', feat4s:'نمایش زمان محلی و منطقهٔ زمانی پایتخت، هرجا ثبت شده باشد',
   feat5t:'دوزبانه فارسی/انگلیسی', feat5s:'جابجایی زبان و راست‌چین/چپ‌چین',
-  feat6t:'پرچم و نشان پایتخت', feat6s:'پرچم کشورها و علامت‌گذاری پایتخت روی نقشه',
+  feat6t:'نشان پرچم و پایتخت', feat6s:'آیکون عمومی پرچم با نشان کد ISO و علامت‌گذاری پایتخت روی نقشه',
   aboutData:'منابع داده', aboutFont:'فونت',
   aboutDataBody:'مرز کشورها و تقسیمات: Natural Earth (۱:۱۰م و ۱:۵۰م) • جمعیت تقسیمات: ویکی‌دیتا • جمعیت و اقتصاد کشورها: بانک جهانی، داده‌های ۲۰۲۵ • مساحت، نام‌های رسمی و نام‌های دیگر: مجموعه‌دادهٔ mledoze/countries • استان‌های ایران: مرکز آمار ایران (سرشماری ۱۳۹۵ / برآورد ۱۴۰۵).',
   aboutFontBody:'وزیرمتن (Vazirmatn) — کامل درون همین فایل جاسازی شده است.',
@@ -719,7 +719,7 @@ en: {
   appTitle:'JahanNama', hdSub:'Interactive globe', pSub:'INTERACTIVE GLOBE',
   home:'World view', rotate:'Spin', settings:'Settings', about:'About',
   searchPh:'Search',
-  hintHome:'Click any country to <b>highlight</b> it, draw its <b>provinces / states</b> and see its full profile — from <b>Iran’s 31 provinces</b> to the most remote island on Earth. <b>Drag</b>: rotate • <b>Scroll</b>: zoom',
+  hintHome:'Click any country to <b>highlight</b> it, draw its <b>provinces / states</b> and see its profile — from <b>Iran’s 31 provinces</b> to the most remote island on Earth. <b>Drag</b>: rotate • <b>Scroll</b>: zoom',
   ctaIran:'Explore Iran’s provinces', ctaIranSub:'31 provinces • 2026 data',
   continent:'Continent', subregion:'Region', capital:'Capital', population:'Population',
   area:'Area', approx:'approx', density:'Density', perKm:'people per km²',
@@ -750,9 +750,9 @@ en: {
   feat1t:'Silky globe motion', feat1s:'mouse & touch drag, inertia, smooth zoom',
   feat2t:'Divisions of every country', feat2s:'provinces, states, districts — 242 territories',
   feat3t:'Special focus on Iran', feat3s:'31 provinces with capitals, population & counties',
-  feat4t:'Live local time', feat4s:'each country’s clock and capital time zone',
+  feat4t:'Live local time', feat4s:'capital clock and time zone, where recorded',
   feat5t:'Persian / English', feat5s:'runtime language switch, RTL & LTR',
-  feat6t:'Flags & capital marks', feat6s:'country flags and capital markers on the map',
+  feat6t:'Flag badge & capital marks', feat6s:'generic flag icon with ISO code badge, and capital markers on the map',
   aboutData:'Data sources', aboutFont:'Font',
   aboutDataBody:'Country & division borders: Natural Earth (1:10m & 1:50m) • division populations: Wikidata • country population & economy: World Bank, 2025 data • areas, official names and alternative names: mledoze/countries data set • Iran provinces: Statistical Centre of Iran (2016 census / 2026 estimate).',
   aboutFontBody:'Vazirmatn — fully embedded inside this very file.',
@@ -872,7 +872,7 @@ function pieceCull(polys){
     for(const q of rings[0]){
       if(q[0]<a0)a0=q[0]; if(q[0]>a1)a1=q[0]; if(q[1]<b0)b0=q[1]; if(q[1]>b1)b1=q[1];
     }
-    const la=(a0+a1)/2*D2R, lo=(b0+b1)/2*D2R;
+    const la=(b0+b1)/2*D2R, lo=(a0+a1)/2*D2R;
     const vx=Math.cos(la)*Math.cos(lo), vy=Math.cos(la)*Math.sin(lo), vz=Math.sin(la);
     let r=0;
     for(const [lo2,la2] of [[a0,b0],[a0,b1],[a1,b0],[a1,b1]]){
