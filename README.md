@@ -8,7 +8,7 @@ English | [فارسی](README.FA.md)
 
 JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: every country's borders, plus its population and economy where recorded, the first-level divisions of all 242 countries and territories, every Iranian province with its census history, a live day/night terminator computed from the sun's actual position, and a fully bilingual English ⇄ فارسی interface that flips direction, numerals and search on demand. Open it once — from disk, from a USB stick, from a phone — and it runs forever with no server, no build step, and not a single network request.
 
-**v5 · 242 countries · 4,572 divisions · ≈1.4 MB**
+**V6 · 242 countries · 4,572 divisions · ≈1.4 MB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-it)
@@ -59,7 +59,7 @@ The result survives link rot, airplane Wi-Fi, air-gapped machines and the year 2
 
 ## Features
 
-- 242 countries & territories with borders and area, plus capitals, population and GDP (World Bank 2025) where recorded — missing fields show as “not recorded”; click any country for its card
+- 242 countries & territories with borders and area, plus capitals, population and GDP (World Bank, mostly 2025 — each card shows its data year) where recorded — missing fields show as “not recorded”; click any country for its card
 - 4,572 first-level divisions (states/provinces/districts) across all 242 countries, outlined when zoomed in
 - Iran's 31 provinces: capitals, area, county counts, 2016-census & 2026-estimate populations, highlights, bilingual descriptions
 - Live day/night terminator from the real sun position (off by default, one switch in settings) + ±12h time-travel dial with an auto button that follows the real clock
@@ -116,6 +116,9 @@ JahanNama/
 ├── README.md     ← this file (English)
 ├── README.FA.md  ← its Persian twin
 ├── PREVIEW.png   ← hero image — the globe in English
+├── PREVIEW.FA.png ← hero image — the globe in Persian
+├── PREVIEW-THEMES.png    ← dark / light themes — English
+├── PREVIEW-THEMES.FA.png ← dark / light themes — Persian
 ├── LICENSE       ← Apache License 2.0
 └── SECURITY.md   ← security policy & legal disclaimer
 ```
@@ -125,7 +128,7 @@ JahanNama/
 Data last updated December 2026 / Azar 1405, as stated in the app's About dialog.
 
 - **Country & division borders:** Natural Earth (1:10m and 1:50m)
-- **Country population & economy:** World Bank, 2025 data
+- **Country population & economy:** World Bank (mostly 2025; a few countries carry an older or newer year, shown on each card)
 - **Division populations:** Wikidata
 - **Areas, official and alternative names:** the [mledoze/countries](https://github.com/mledoze/countries) data set
 - **Iran provinces:** Statistical Centre of Iran (2016 census / 2026 estimate)
@@ -150,7 +153,7 @@ Yes — the CSP blocks every outbound request by design, and it still works. The
 195 is the count of UN member states; the other ~47 are territories and dependencies people actually search for — Greenland, Puerto Rico, Aruba, Hong Kong — each with its own card and divisions.
 
 **Where do the population numbers come from?**
-Country-level population and GDP are World Bank 2025 figures where recorded (a few territories have none, and their cards say “not recorded”); Iranian provinces carry the 2016 census alongside the 2026 estimate.
+Country-level population and GDP are World Bank figures where recorded — mostly 2025, with a few countries on an older or newer year that each card states (a few territories have none, and their cards say “not recorded”); Iranian provinces carry the 2016 census alongside the 2026 estimate.
 
 **Can I use it in my own project?**
 Yes — Apache-2.0. The file is self-contained by design; embed it, fork it, strip it for parts.
