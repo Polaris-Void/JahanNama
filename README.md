@@ -18,7 +18,7 @@ JahanNama packs an entire interactive atlas into one ~1.4 MB HTML document: ever
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Open the globe online](https://polaris-void.github.io/JahanNama/)** · **⬇ [Download JahanNama.html (v5)](https://github.com/Polaris-Void/JahanNama/releases/download/v5/JahanNama.html)** · [Features](#features) · [Run it](#run-it)
+**▶ [Open the globe online](https://polaris-void.github.io/JahanNama/)** · **⬇ [Download JahanNama.html (V6)](https://github.com/Polaris-Void/JahanNama/releases/download/V6/JahanNama.html)** · [Features](#features) · [Run it](#run-it)
 
 </div>
 
@@ -77,7 +77,7 @@ The result survives link rot, airplane Wi-Fi, air-gapped machines and the year 2
 
 Three ways, in order of simplicity:
 
-1. **Just open it.** Download [`JahanNama.html` from the v5 release](https://github.com/Polaris-Void/JahanNama/releases/download/v5/JahanNama.html) (or `index.html` from this repo) and double-click — that's the whole atlas.
+1. **Just open it.** Download [`JahanNama.html` from the V6 release](https://github.com/Polaris-Void/JahanNama/releases/download/V6/JahanNama.html) (or `index.html` from this repo) and double-click — that's the whole atlas.
 2. **Open it online.** [polaris-void.github.io/JahanNama](https://polaris-void.github.io/JahanNama/) — the same single file, served by GitHub Pages.
 3. **Serve it locally.**
    ```bash

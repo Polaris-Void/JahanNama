@@ -22,7 +22,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
-**▶ [باز کردن کره به‌صورت آنلاین](https://polaris-void.github.io/JahanNama/#lang=fa)** · **⬇ [دانلود JahanNama.html (نسخهٔ ۵)](https://github.com/Polaris-Void/JahanNama/releases/download/v5/JahanNama.html)** · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
+**▶ [باز کردن کره به‌صورت آنلاین](https://polaris-void.github.io/JahanNama/#lang=fa)** · **⬇ [دانلود JahanNama.html (نسخهٔ ۶)](https://github.com/Polaris-Void/JahanNama/releases/download/V6/JahanNama.html)** · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
 
 </div>
 
@@ -87,7 +87,7 @@
 
 سه راه، به ترتیب سادگی:
 
-1. **فقط بازش کنید.** [`JahanNama.html` از ریلیز نسخهٔ ۵](https://github.com/Polaris-Void/JahanNama/releases/download/v5/JahanNama.html) (یا `index.html` همین ریپازیتوری) را دانلود و دابل‌کلیک کنید — کل اطلس همین است.
+1. **فقط بازش کنید.** [`JahanNama.html` از ریلیز نسخهٔ ۶](https://github.com/Polaris-Void/JahanNama/releases/download/V6/JahanNama.html) (یا `index.html` همین ریپازیتوری) را دانلود و دابل‌کلیک کنید — کل اطلس همین است.
 2. **آنلاین بازش کنید.** [polaris-void.github.io/JahanNama](https://polaris-void.github.io/JahanNama/#lang=fa) — همان یک فایل، روی گیت‌هاب پیجز.
 3. **لوکال سرو کنید.**
    ```bash
