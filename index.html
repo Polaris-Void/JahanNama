@@ -514,6 +514,15 @@ html[data-theme="light"] #ftClock{background:rgba(239,233,219,.94)}
 #themeBtn .moon{display:none}
 html[data-theme="light"] #themeBtn .sun{display:none}
 html[data-theme="light"] #themeBtn .moon{display:block}
+
+/* universal: touch-sized toolbar controls on coarse pointers */
+@media(pointer:coarse){
+  .tbtn{width:44px;height:44px}
+  #langEN,#langFA{min-height:44px}
+  #zin,#zout{min-width:44px}
+  #ghBtn{min-width:44px;min-height:44px}
+}
+
 </style>
 </head>
 <body>
